@@ -310,14 +310,11 @@
                 </div>
             </div>
 
-<form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
-
-    <!-- Web3Forms Access Key -->
+<form action="https://api.web3forms.com/submit" method="POST">
+    
     <input type="hidden" name="access_key" value="2438b4f3-ca3b-4ed1-8931-b2add7f03859">
 
-    <!-- Optional: redirect after success -->
-<input type="hidden" name="redirect" value="https://sourovboksh.github.io/portfolio-website/success.html">
-
+    <input type="hidden" name="subject" value="New Contact Message from Portfolio">
 
     <div class="form-group">
         <input type="text" name="name" placeholder="Your Name" required>
@@ -328,15 +325,10 @@
     </div>
 
     <div class="form-group">
-        <input type="text" name="subject" placeholder="Subject" required>
-    </div>
-
-    <div class="form-group">
         <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
     </div>
 
     <button type="submit" class="btn btn-primary">Send Message</button>
-
 </form>
 
         </div>
